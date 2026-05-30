@@ -41,7 +41,7 @@ shecan/
 cd backend
 cp .env.example .env       # Edit values, especially MONGODB_URI & JWT_SECRET
 npm install
-npm run dev                 # Starts on http://localhost:5000
+npm run dev                 # Starts on http://localhost:3000
 ```
 
 ### 3. Frontend Setup
