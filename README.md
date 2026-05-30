@@ -58,8 +58,6 @@ Set in `backend/.env`:
 - **Email:** `admin@shecanfoundation.org`
 - **Password:** `Admin@123456`
 
-> ⚠️ Change these before deploying to production!
-
 ---
 
 ## 🌐 API Endpoints
