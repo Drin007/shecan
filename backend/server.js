@@ -14,10 +14,9 @@ const { seedAdmin } = require('./controllers/authController');
 const app = express();
 
 app.use(helmet());
+
 app.use(cors({
-  origin: process.env.NODE_ENV === 'production'
-    ? 'https://your-frontend-domain.com'
-    : 'http://localhost:5173',
+  origin: process.env.FRONTEND_URL,
   credentials: true
 }));
 
